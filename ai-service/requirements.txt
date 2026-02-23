@@ -1,0 +1,10 @@
+fastapi==0.110.0
+uvicorn[standard]==0.27.1
+openai==1.14.0
+azure-cognitiveservices-speech==1.35.0
+httpx==0.27.0
+pydantic==2.6.3
+python-multipart==0.0.9
+python-dotenv==1.0.1
+redis==5.0.2
+typing-extensions==4.10.0
